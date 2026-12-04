@@ -11,7 +11,7 @@ const sections = [
 ]
 
 export default function PrivacyPage() {
-  return <PageFrame><PageHero eyebrow="Legal / Privacy" title={<>Your data stays <span className="text-primary">on your keyboard.</span></>} description="Typely is built to be private by default. This page explains, in plain language, what we collect, what we don't, and how you stay in control." action="Open practice" />
+  return <PageFrame><PageHero eyebrow="Legal / Privacy" title={<>Your data stays <span className="text-primary">on your keyboard.</span></>} description="Typely is built to be private by default. This page explains, in plain language, what we collect, what we don't, and how you stay in control." action="Open practice" icon="shield" points={['Stored locally in your browser', 'No account required', 'We never sell your data']} />
     <section className="mx-auto max-w-3xl px-5 pb-24 md:px-8"><div className="grid gap-10">{sections.map((section, index) => <div key={section.title}><SectionLabel>0{index + 1} / {section.title}</SectionLabel><h2 className="text-2xl font-semibold tracking-tight md:text-3xl">{section.title}</h2><p className="mt-3 leading-7 text-muted-foreground">{section.body}</p></div>)}</div><p className="mt-14 border-t border-border pt-6 text-xs text-muted-foreground">Last updated: August 15, 2026 · Effective immediately.</p></section>
   </PageFrame>
 }

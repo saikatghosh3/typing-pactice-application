@@ -1,6 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { ScrollToTop } from '@/components/scroll-to-top'
+import { ScrollProgress } from '@/components/scroll-progress'
 import { Loader } from '@/components/loader'
 import './globals.css'
 
@@ -17,5 +18,5 @@ export const viewport: Viewport = {
 }
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en" className="bg-background" data-scroll-behavior="smooth" suppressHydrationWarning><body className="antialiased" suppressHydrationWarning>{children}{process.env.NODE_ENV === 'production' && <Analytics />}<ScrollToTop /><Loader /></body></html>
+  return <html lang="en" className="bg-background" data-scroll-behavior="smooth" suppressHydrationWarning><body className="antialiased" suppressHydrationWarning>{children}{process.env.NODE_ENV === 'production' && <Analytics />}<ScrollProgress /><ScrollToTop /><Loader /></body></html>
 }

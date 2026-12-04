@@ -13,7 +13,7 @@ const sections = [
 ]
 
 export default function TermsPage() {
-  return <PageFrame><PageHero eyebrow="Legal / Terms" title={<>Simple terms for a <span className="text-primary">calm practice.</span></>} description="The short version: use Typely to practice, keep it respectful, and your data stays yours. Here are the details." action="Open practice" />
+  return <PageFrame><PageHero eyebrow="Legal / Terms" title={<>Simple terms for a <span className="text-primary">calm practice.</span></>} description="The short version: use Typely to practice, keep it respectful, and your data stays yours. Here are the details." action="Open practice" icon="file" points={['Plain-language terms', 'Free core, fair use', 'Your data stays yours']} />
     <section className="mx-auto max-w-3xl px-5 pb-24 md:px-8"><div className="grid gap-10">{sections.map((section, index) => <div key={section.title}><SectionLabel>0{index + 1} / {section.title}</SectionLabel><h2 className="text-2xl font-semibold tracking-tight md:text-3xl">{section.title}</h2><p className="mt-3 leading-7 text-muted-foreground">{section.body}</p></div>)}</div><p className="mt-14 border-t border-border pt-6 text-xs text-muted-foreground">Last updated: August 15, 2026 · Effective immediately.</p></section>
   </PageFrame>
 }
